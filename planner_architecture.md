@@ -1,6 +1,6 @@
 # Planner Architecture
 
-Technical architecture of the Remarkably Organized planner app.
+Technical architecture of the Remarkably Organized Planner app.
 
 ## Tech Stack
 
