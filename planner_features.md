@@ -38,7 +38,7 @@ Custom page sections that appear after calendar spreads. Each collection has:
 
 ## Calendar Event Syncing
 
-Import events from external ICS URLs (Google Calendar, iCloud, etc.) that populate into monthly, weekly, and daily grids automatically.
+Import events from external ICS URLs (Google Calendar, iCloud, etc.) that populate into monthly, weekly (including agenda and notes-based grid, columns, and rows templates), and daily grids automatically. Time-specific events show start times in short format (e.g. 10 AM, 2:30 PM) next to the event name on notes-based weekly pages.
 
 ## Design & Layout
 

@@ -4,13 +4,17 @@ The Presets Library provides starter configurations that configure the planner's
 
 ## Predefined Presets
 
-Standard configurations are defined in `src/lib/data/presets.ts`:
+Standard configurations are defined under the [presets/](file:///home/xopher/www/x/remarkably-organized/src/lib/data/presets/) directory:
 
 - **Minimalist**: Clean slate with calendar views only and no daily or weekly notes.
 - **Productivity**: Default setup with balanced layouts for daily tasks.
 - **TimeBlocker**: Rigid time-blocking templates for deep focus.
 - **Mindfulness**: Combines productivity with reflection and gratitude tracking.
-- **Academic**: Starts in August, uses a 24-hour clock, and has classroom notebook collections.
+- **The Student**: Semester-based tracking with class schedules, assignment deadlines, and grade rosters.
+- **The Educator**: Lesson plans, class rosters, grade trackers, and curriculum calendars for teachers.
+- **The Lifelong Learner**: Track self-paced courses, reading lists, skill acquisition, and personal insights.
+- **The Linguist**: Master new languages with vocabulary logs, grammar drills, and daily immersion tracking.
+- **The Astrologer**: An occult study of the stars. Track lunar phases, chart transits, and manifest your intentions.
 - **Engineer**: Numbered lists, scrum standup notes, and sprint planning.
 - **Manager**: Meeting minutes, habit trackers, and finance logs.
 - **Quarterly**: 90-day strategy layouts with sprints.
