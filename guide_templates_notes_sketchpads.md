@@ -1,5 +1,9 @@
 # User Guide: Notes & Sketchpads
 
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+
+---
+
 Sometimes, the best planning tool is an empty page with just the right amount of subtle structure. The **Notes & Sketchpads** templates provide the foundational canvases you need for brainstorming, journaling, and technical drawing.
 
 ---
@@ -52,3 +56,7 @@ Sometimes, the best planning tool is an empty page with just the right amount of
 - Solid intersecting horizontal and vertical lines forming a continuous square grid.
 - Highly structured canvas.
 - Available in three grid sizes (Small, Medium, Large).
+
+---
+
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**

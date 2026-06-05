@@ -1,5 +1,9 @@
 # User Guide: Calendars & Timelines
 
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+
+---
+
 The **Calendars & Timelines** templates are the backbone of your Remarkably Organized Planner, offering a structured, high-level view of your days, months, quarters, and year. They are designed to keep you oriented across the entire year while leaving space for large-scale planning.
 
 ---
@@ -16,7 +20,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 **When to use it:** Perfect for annual goal setting, vision boarding, or outlining the primary themes of your year.
 **Key Features:**
 - Dual-column structure providing ample space for bullet points, long-form thoughts, or mind maps.
-- Acts as a companion page to the Year Calendar to flesh out annual objectives.
+- Acts as a companion page to the [Year Calendar](#year-calendar-calendar-year) to flesh out annual objectives.
 
 ## Future Log Year (`future-log-year`)
 **What it is:** A forward-planning log split into individual months.
@@ -45,7 +49,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 **When to use it:** Use this to define actionable targets for your 90-day sprints.
 **Key Features:**
 - Sections for primary focus areas, required milestones, and actionable sub-tasks.
-- Helps translate high-level annual visions into achievable quarterly steps.
+- Helps translate high-level annual visions into achievable quarterly steps. Pair this with [Task Progress](guide_templates_productivity.md#task-list-priority-progress) to monitor completion.
 
 ## Quarter Overview (`overview-quarter`)
 **What it is:** A high-level summary and tracker for the quarter.
@@ -60,7 +64,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 **When to use it:** Your go-to template for monthly planning. Use it to track appointments, bills, birthdays, and daily events.
 **Key Features:**
 - Standard date cells with ample writing room.
-- Fully supports **External Calendar Syncing**: If you import an ICS calendar, events will automatically populate into the correct date cells.
+- Fully supports **External Calendar Syncing**: If you import an ICS calendar, events will automatically populate into the correct date cells (see [Calendar Syncing Details](planner_features.md#calendar-event-syncing)).
 
 ## Monthly Calendar – With Notes (`calendar-month-with-notes`)
 **What it is:** A monthly grid paired with a dedicated notes sidebar.
@@ -68,4 +72,8 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 **Key Features:**
 - Compacts the calendar grid slightly to make room for a lined sidebar column.
 - The sidebar is perfect for a master monthly task list or habit tracker.
-- Also supports **External Calendar Syncing**.
+- Also supports **External Calendar Syncing** (see [Calendar Syncing Details](planner_features.md#calendar-event-syncing)).
+
+---
+
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**

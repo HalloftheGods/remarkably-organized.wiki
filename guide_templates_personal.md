@@ -1,5 +1,9 @@
 # User Guide: Personal & Spiritual
 
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+
+---
+
 The **Personal & Spiritual** templates are crafted for introspection, philosophical practice, and spiritual exploration. They provide structured spaces for connecting with your inner self, expressing gratitude, and exploring esoteric systems.
 
 ---
@@ -12,7 +16,7 @@ The **Personal & Spiritual** templates are crafted for introspection, philosophi
 **Key Features:**
 - **Morning Preparation:** Prompts to anticipate challenges and set intentions based on Stoic principles (e.g., "What is within my control today?").
 - **Evening Review:** Queries to examine your actions without judgment.
-- **Virtue Check-in:** A tracker to rate how well you practiced the four cardinal virtues: Wisdom, Courage, Justice, and Temperance.
+- **Virtue Check-in:** A tracker to rate how well you practiced the four cardinal virtues: Wisdom, Courage, Justice, and Temperance. (Pairs well with [Daily Agenda – Mindful](guide_templates_agendas.md#daily-agenda---mindful-agenda-day-mindful) for mindful start/end routines.)
 
 ### Gratitude & Affirmation Page (`gratitude-page`)
 **What it is:** A positive psychology tool for cultivating a mindset of abundance.
@@ -21,7 +25,7 @@ The **Personal & Spiritual** templates are crafted for introspection, philosophi
 - Listing inputs to write down specific things you are grateful for.
 - Space to declare positive affirmations.
 - A daily joy highlight section to capture a specific happy moment.
-- An "Acts of Kindness" grid to log nice things you've done for others.
+- An "Acts of Kindness" grid to log nice things you've done for others. (Cross-referenced in [Daily Agenda – Mindful](guide_templates_agendas.md#daily-agenda---mindful-agenda-day-mindful).)
 
 ### Devotional & Scripture Page (`devotional-page`)
 **What it is:** A structured page for religious study and prayer.
@@ -51,3 +55,7 @@ The **Personal & Spiritual** templates are crafted for introspection, philosophi
 - Space to log planetary placements (Sun, Moon, Rising, etc.) and their corresponding zodiac signs and degrees.
 - A section for noting which astrological Houses the planets fall into.
 - Areas to document major aspects (trines, squares) and active transits.
+
+---
+
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
