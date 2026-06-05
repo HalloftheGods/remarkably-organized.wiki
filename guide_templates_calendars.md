@@ -84,7 +84,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 
 ## Monthly Calendar – With Notes (`calendar-month-with-notes`)
 
-**What it is:** A monthly grid paired with a dedicated notes sidebar.
+**What it is:** A monthly grid paired with a dedicated dotted notes section.
 **When to use it:** When you need the structure of a monthly calendar but also want a place to list monthly to-dos, ongoing goals, or parking-lot ideas.
 **Key Features:**
 
