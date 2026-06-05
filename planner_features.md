@@ -6,27 +6,27 @@ A reference of all available planner features and page types.
 
 | Spread                                                                      | Description                                      |
 | --------------------------------------------------------------------------- | ------------------------------------------------ |
-| [Yearly](guide_templates_calendars.md#year-calendar-calendar-year)          | Full-year calendar grid with optional note pages |
-| [Quarterly](guide_templates_calendars.md#quarter-calendar-calendar-quarter) | 3-month overview with goals and note pages       |
-| [Monthly](guide_templates_calendars.md#monthly-calendar-calendar-month)     | Calendar grid with or without notes sidebar      |
-| [Weekly](guide_templates_agendas.md#weekly-templates)                       | Agenda or notes layout per week                  |
-| [Daily](guide_templates_agendas.md#daily-templates)                         | Individual day pages with customizable templates |
+| [Yearly](guide_templates_calendars#year-calendar-calendar-year)          | Full-year calendar grid with optional note pages |
+| [Quarterly](guide_templates_calendars#quarter-calendar-calendar-quarter) | 3-month overview with goals and note pages       |
+| [Monthly](guide_templates_calendars#monthly-calendar-calendar-month)     | Calendar grid with or without notes sidebar      |
+| [Weekly](guide_templates_agendas#weekly-templates)                       | Agenda or notes layout per week                  |
+| [Daily](guide_templates_agendas#daily-templates)                         | Individual day pages with customizable templates |
 
 ## Page Templates
 
 | Template                                                                                                                                     | Best For                               |
 | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
-| [Blank](guide_templates_notes_sketchpads.md#blank-page-blank)                                                                                | Freeform sketching, mind maps          |
-| [Dotted Grid (S/M/L)](guide_templates_notes_sketchpads.md#sketch---dotted-grid-small--medium--large-dotted-small-dotted-medium-dotted-large) | Bullet journaling, wireframes          |
-| [Grid (S/M/L)](guide_templates_notes_sketchpads.md#sketch---grid-small--medium--large-grid-small-grid-medium-grid-large)                     | Technical drawings, structured layouts |
-| [Lined (S/M/L)](guide_templates_notes_sketchpads.md#notes---lined-small--medium--large-lined-small-lined-medium-lined-large)                 | Writing, journaling                    |
-| [Numbered (S/M/L)](guide_templates_notes_sketchpads.md#notes---numbered-small--medium--large-numbered-small-numbered-medium-numbered-large)  | Indexed logs, procedures               |
-| [To-Do List (S/M/L)](guide_templates_productivity.md#to-do-list-small--medium--large-todo-small-todo-todo-large)                             | Task checklists                        |
-| [Task Progress](guide_templates_productivity.md#task-list---priority--progress-tasklist-progress)                                            | Visual progress bars for goals         |
-| [Agenda (Daily/Weekly)](guide_templates_agendas.md)                                                                                          | Time-blocked scheduling                |
-| [Habit Checkboxes](guide_templates_wellness.md)                                                                                              | Weekly or monthly habit tracking       |
-| [Meeting Minutes](guide_templates_professional.md#meeting-minutes-meeting-minutes)                                                           | Attendees, notes, action items         |
-| [Finance Tracker](guide_templates_home.md#budget--finance-tracker-finance-tracker)                                                           | Income, expenses, balances             |
+| [Blank](guide_templates_notes_sketchpads#blank-page-blank)                                                                                | Freeform sketching, mind maps          |
+| [Dotted Grid (S/M/L)](guide_templates_notes_sketchpads#sketch---dotted-grid-small--medium--large-dotted-small-dotted-medium-dotted-large) | Bullet journaling, wireframes          |
+| [Grid (S/M/L)](guide_templates_notes_sketchpads#sketch---grid-small--medium--large-grid-small-grid-medium-grid-large)                     | Technical drawings, structured layouts |
+| [Lined (S/M/L)](guide_templates_notes_sketchpads#notes---lined-small--medium--large-lined-small-lined-medium-lined-large)                 | Writing, journaling                    |
+| [Numbered (S/M/L)](guide_templates_notes_sketchpads#notes---numbered-small--medium--large-numbered-small-numbered-medium-numbered-large)  | Indexed logs, procedures               |
+| [To-Do List (S/M/L)](guide_templates_productivity#to-do-list-small--medium--large-todo-small-todo-todo-large)                             | Task checklists                        |
+| [Task Progress](guide_templates_productivity#task-list---priority--progress-tasklist-progress)                                            | Visual progress bars for goals         |
+| [Agenda (Daily/Weekly)](guide_templates_agendas)                                                                                          | Time-blocked scheduling                |
+| [Habit Checkboxes](guide_templates_wellness)                                                                                              | Weekly or monthly habit tracking       |
+| [Meeting Minutes](guide_templates_professional#meeting-minutes-meeting-minutes)                                                           | Attendees, notes, action items         |
+| [Finance Tracker](guide_templates_home#budget--finance-tracker-finance-tracker)                                                           | Income, expenses, balances             |
 
 ## Collections
 

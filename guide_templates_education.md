@@ -1,6 +1,6 @@
 # User Guide: Education & Academics
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -53,7 +53,7 @@ The **Education & Academics** templates are tailored for both sides of the class
 
 - Space to map out your own curriculum milestones.
 - A resource log to track books, courses, or tutorials you are using.
-- A daily or weekly insight tracker to document "Aha!" moments and overcome plateaus. (Pairs well with [Task List – Priority & Progress](guide_templates_productivity.md#task-list---priority--progress-tasklist-progress) for tracking micro-tasks.)
+- A daily or weekly insight tracker to document "Aha!" moments and overcome plateaus. (Pairs well with [Task List – Priority & Progress](guide_templates_productivity#task-list---priority--progress-tasklist-progress) for tracking micro-tasks.)
 
 ### Language Learning Tracker (`language-learning`)
 
@@ -78,7 +78,7 @@ The **Education & Academics** templates are tailored for both sides of the class
 - A header for the Book Title, Author, Genre, and Date Finished.
 - A 5-star rating system.
 - Space to write a comprehensive review or summary.
-- Dedicated sections for copying down key quotes and logging your total monthly reading count. (If you need blank pages to write longer analysis, see [Notes & Sketchpads](guide_templates_notes_sketchpads.md).)
+- Dedicated sections for copying down key quotes and logging your total monthly reading count. (If you need blank pages to write longer analysis, see [Notes & Sketchpads](guide_templates_notes_sketchpads).)
 
 ### Media & Entertainment Tracker (`media-tracker`)
 
@@ -91,4 +91,4 @@ The **Education & Academics** templates are tailored for both sides of the class
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**

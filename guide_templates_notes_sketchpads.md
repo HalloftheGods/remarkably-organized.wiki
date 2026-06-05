@@ -1,6 +1,6 @@
 # User Guide: Notes & Sketchpads
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -69,4 +69,4 @@ Sometimes, the best planning tool is an empty page with just the right amount of
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**

@@ -24,4 +24,4 @@ The setup wizard features a custom design row dedicated to Emojis (under the Typ
 
 ---
 
-⬅️ **[Back to Planner Features](planner_features.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Planner Features](planner_features)** | 🏠 **[Back to Wiki Home](Home)**

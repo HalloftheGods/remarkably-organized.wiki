@@ -1,6 +1,6 @@
 # User Guide: Wellness & Health
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -27,7 +27,7 @@ The **Wellness & Health** templates are designed to help you nurture your body a
 **Key Features:**
 
 - A 7-day grid with dedicated rows for Breakfast, Lunch, Dinner, and Snacks.
-- A sidebar area specifically designed to act as your weekly grocery shopping list. (Pairs well with [To-do List](guide_templates_productivity.md#to-do-list-small--medium--large-todo-small-todo-todo-large) for shopping runs.)
+- A sidebar area specifically designed to act as your weekly grocery shopping list. (Pairs well with [To-do List](guide_templates_productivity#to-do-list-small--medium--large-todo-small-todo-todo-large) for shopping runs.)
 
 ### Recipe Card & Meal Prep (`recipe-card`)
 
@@ -51,7 +51,7 @@ The **Wellness & Health** templates are designed to help you nurture your body a
 
 - Trackers for daily hydration (water intake) and hours of sleep.
 - An activity log for gentle movement or self-care routines.
-- Prompts for emotional reflection and dietary notes (e.g., how certain foods made you feel). (Pairs well with [Daily Agenda – Mindful](guide_templates_agendas.md#daily-agenda---mindful-agenda-day-mindful) for holistic daily planning.)
+- Prompts for emotional reflection and dietary notes (e.g., how certain foods made you feel). (Pairs well with [Daily Agenda – Mindful](guide_templates_agendas#daily-agenda---mindful-agenda-day-mindful) for holistic daily planning.)
 
 ### Energy & Mood Matrix (`energy-matrix`)
 
@@ -60,7 +60,7 @@ The **Wellness & Health** templates are designed to help you nurture your body a
 **Key Features:**
 
 - A heat-map style matrix. You can color in or plot points to see where your energy and mood intersect on any given day.
-- Space to log external factors that might have influenced your state (e.g., "slept poorly", "stressful meeting"). (Provides excellent context when reviewing your [Daily High-Performance Agenda](guide_templates_agendas.md#daily-high-performance-agenda-agenda-day-high-performance) performance ratings.)
+- Space to log external factors that might have influenced your state (e.g., "slept poorly", "stressful meeting"). (Provides excellent context when reviewing your [Daily High-Performance Agenda](guide_templates_agendas#daily-high-performance-agenda-agenda-day-high-performance) performance ratings.)
 
 ### Meditation & Breathwork Log (`meditation-log`)
 
@@ -96,4 +96,4 @@ The **Wellness & Health** templates are designed to help you nurture your body a
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**

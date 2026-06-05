@@ -19,4 +19,4 @@ The feature is integrated directly into the atomic `TemplateThumbnail` component
 
 ---
 
-⬅️ **[Back to Planner Features](planner_features.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Planner Features](planner_features)** | 🏠 **[Back to Wiki Home](Home)**

@@ -1,6 +1,6 @@
 # User Guide: Productivity & Task Management
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -17,7 +17,7 @@ The **Productivity & Task Management** templates are engineered to help you prio
 **Key Features:**
 
 - Simple layout featuring a column of checkboxes and lined writing space.
-- Available in three line heights (Small, Medium, Large) depending on your handwriting size and how much you need to fit on a page. (For plain lined pages, see [Notes & Sketchpads](guide_templates_notes_sketchpads.md#notes--lined-small--medium--large-lined-small-lined-lined-large).)
+- Available in three line heights (Small, Medium, Large) depending on your handwriting size and how much you need to fit on a page. (For plain lined pages, see [Notes & Sketchpads](guide_templates_notes_sketchpads#notes--lined-small--medium--large-lined-small-lined-lined-large).)
 
 ### Task List – Priority & Progress (`tasklist-progress`)
 
@@ -39,7 +39,7 @@ The **Productivity & Task Management** templates are engineered to help you prio
 **Key Features:**
 
 - Sections for Sprint Goals and a Backlog.
-- Swimlanes or columns for "To Do", "In Progress", and "Done", allowing you to visually move tasks across the board. Pairs well with the [Bi-Weekly Planner / Sprint Log](guide_templates_agendas.md#bi-weekly-planner--sprint-log-agenda-biweek).
+- Swimlanes or columns for "To Do", "In Progress", and "Done", allowing you to visually move tasks across the board. Pairs well with the [Bi-Weekly Planner / Sprint Log](guide_templates_agendas#bi-weekly-planner--sprint-log-agenda-biweek).
 
 ### Goal Breakdown (OKRs) (`okr-tracker`)
 
@@ -49,7 +49,7 @@ The **Productivity & Task Management** templates are engineered to help you prio
 
 - Top section to define the overarching Objective.
 - Sub-sections to list the measurable Key Results required to achieve that objective.
-- Space to track progress and update metrics. (Pairs well with [Quarter Goals](guide_templates_calendars.md#quarter-goals-goals-quarter) for managing 90-day targets.)
+- Space to track progress and update metrics. (Pairs well with [Quarter Goals](guide_templates_calendars#quarter-goals-goals-quarter) for managing 90-day targets.)
 
 ### Eisenhower Matrix (`eisenhower-matrix`)
 
@@ -75,7 +75,7 @@ The **Productivity & Task Management** templates are engineered to help you prio
 
 - Space to define the task you are focusing on.
 - Visual markers to check off completed 25-minute Pomodoro cycles.
-- Indicators for when to take short and long breaks. (Pairs well with [Daily Agenda – Time-Boxer](guide_templates_agendas.md#daily-agenda--time-boxer-agenda-day-timebox).)
+- Indicators for when to take short and long breaks. (Pairs well with [Daily Agenda – Time-Boxer](guide_templates_agendas#daily-agenda--time-boxer-agenda-day-timebox).)
 
 ### Side Quest Tracker (`side-quest-tracker`)
 
@@ -90,4 +90,4 @@ The **Productivity & Task Management** templates are engineered to help you prio
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**

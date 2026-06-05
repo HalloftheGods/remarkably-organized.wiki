@@ -1,6 +1,6 @@
 # User Guide: Personal & Spiritual
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -18,7 +18,7 @@ The **Personal & Spiritual** templates are crafted for introspection, philosophi
 
 - **Morning Preparation:** Prompts to anticipate challenges and set intentions based on Stoic principles (e.g., "What is within my control today?").
 - **Evening Review:** Queries to examine your actions without judgment.
-- **Virtue Check-in:** A tracker to rate how well you practiced the four cardinal virtues: Wisdom, Courage, Justice, and Temperance. (Pairs well with [Daily Agenda – Mindful](guide_templates_agendas.md#daily-agenda---mindful-agenda-day-mindful) for mindful start/end routines.)
+- **Virtue Check-in:** A tracker to rate how well you practiced the four cardinal virtues: Wisdom, Courage, Justice, and Temperance. (Pairs well with [Daily Agenda – Mindful](guide_templates_agendas#daily-agenda---mindful-agenda-day-mindful) for mindful start/end routines.)
 
 ### Gratitude & Affirmation Page (`gratitude-page`)
 
@@ -29,7 +29,7 @@ The **Personal & Spiritual** templates are crafted for introspection, philosophi
 - Listing inputs to write down specific things you are grateful for.
 - Space to declare positive affirmations.
 - A daily joy highlight section to capture a specific happy moment.
-- An "Acts of Kindness" grid to log nice things you've done for others. (Cross-referenced in [Daily Agenda – Mindful](guide_templates_agendas.md#daily-agenda---mindful-agenda-day-mindful).)
+- An "Acts of Kindness" grid to log nice things you've done for others. (Cross-referenced in [Daily Agenda – Mindful](guide_templates_agendas#daily-agenda---mindful-agenda-day-mindful).)
 
 ### Devotional & Scripture Page (`devotional-page`)
 
@@ -68,4 +68,4 @@ The **Personal & Spiritual** templates are crafted for introspection, philosophi
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**

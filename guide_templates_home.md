@@ -1,6 +1,6 @@
 # User Guide: Home & Lifestyle
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -19,7 +19,7 @@ The **Home & Lifestyle** templates are your command center for domestic manageme
 - Sections to log expected vs. actual Income.
 - Tables for Fixed Expenses (rent, utilities) and Variable Expenses (groceries, entertainment).
 - Trackers for savings goals and debt payoff.
-- A final cash flow calculation area. (For a summary grid, see the [Planner Features](planner_features.md#page-templates) list.)
+- A final cash flow calculation area. (For a summary grid, see the [Planner Features](planner_features#page-templates) list.)
 
 ### Property Listing Sheet (`property-listing`)
 
@@ -88,8 +88,8 @@ The **Home & Lifestyle** templates are your command center for domestic manageme
 
 - Top section for crucial flight details, confirmation numbers, and hotel information.
 - A day-by-day itinerary block to map out tours and reservations.
-- A comprehensive packing list broken down by category (Clothing, Toiletries, Electronics, Documents). (If you need a blank/ruled checklist instead, see the standard [To-do List](guide_templates_productivity.md#to-do-list-small--medium--large-todo-small-todo-todo-large).)
+- A comprehensive packing list broken down by category (Clothing, Toiletries, Electronics, Documents). (If you need a blank/ruled checklist instead, see the standard [To-do List](guide_templates_productivity#to-do-list-small--medium--large-todo-small-todo-todo-large).)
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**

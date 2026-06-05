@@ -21,4 +21,4 @@ A search box is placed in the top-right corner of the template gallery modal (`G
 
 ---
 
-⬅️ **[Back to Planner Features](planner_features.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Planner Features](planner_features)** | 🏠 **[Back to Wiki Home](Home)**

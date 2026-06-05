@@ -88,4 +88,4 @@ The main `planner/+page.svelte` (1800+ lines) should be decomposed into separate
 
 ---
 
-⬅️ **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Wiki Home](Home)**

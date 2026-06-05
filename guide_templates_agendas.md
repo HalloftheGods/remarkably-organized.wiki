@@ -1,6 +1,6 @@
 # User Guide: Agendas & Schedules
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -52,7 +52,7 @@ The **Agendas & Schedules** templates are where the tactical planning happens. W
 **Key Features:**
 
 - Top 3 Priorities and an hourly schedule.
-- **Energy & Focus Checks:** Interactive bubbles to rate your AM and PM energy levels. (Pairs well with [Energy & Mood Matrix](guide_templates_wellness.md#energy--mood-matrix-energy-matrix) for tracking long-term trends.)
+- **Energy & Focus Checks:** Interactive bubbles to rate your AM and PM energy levels. (Pairs well with [Energy & Mood Matrix](guide_templates_wellness#energy--mood-matrix-energy-matrix) for tracking long-term trends.)
 - **Networking & Outreach:** A dedicated section to track professional connections made that day.
 - **Evening Reflection:** Prompts for wins and areas of improvement.
 
@@ -62,7 +62,7 @@ The **Agendas & Schedules** templates are where the tactical planning happens. W
 **When to use it:** When you want to ensure self-care is integrated into your daily routine.
 **Key Features:**
 
-- Sections for setting a daily intention, expressing gratitude (see [Gratitude Page](guide_templates_personal.md#gratitude--affirmation-page-gratitude-page)), and checking in with how your body feels.
+- Sections for setting a daily intention, expressing gratitude (see [Gratitude Page](guide_templates_personal#gratitude--affirmation-page-gratitude-page)), and checking in with how your body feels.
 - Includes a standard schedule block alongside evening reflection prompts.
 
 ### Daily Notes (`notes-day`)
@@ -92,7 +92,7 @@ The **Agendas & Schedules** templates are where the tactical planning happens. W
 **When to use it:** When you need a balance of hard scheduling and freeform task listing.
 **Key Features:**
 
-- Syncs seamlessly with external ICS calendars (see [Calendar Syncing Details](planner_features.md#calendar-event-syncing)). Start times (e.g., "10 AM") are displayed in short format next to synced event names.
+- Syncs seamlessly with external ICS calendars (see [Calendar Syncing Details](planner_features#calendar-event-syncing)). Start times (e.g., "10 AM") are displayed in short format next to synced event names.
 
 ### Weekly Calendar – Columns (`agenda-week-notes-columns`)
 
@@ -136,8 +136,8 @@ The **Agendas & Schedules** templates are where the tactical planning happens. W
 **When to use it:** Ideal for software developers or project managers working in 2-week Agile sprints.
 **Key Features:**
 
-- Allows you to track project staging, sprint goals, and high-level milestones over a two-week period. Pairs perfectly with the [Sprint Planner](guide_templates_productivity.md#task-list---sprint-planner-sprint-planner) and [Project Planner](guide_templates_professional.md#project-planner-project-planner).
+- Allows you to track project staging, sprint goals, and high-level milestones over a two-week period. Pairs perfectly with the [Sprint Planner](guide_templates_productivity#task-list---sprint-planner-sprint-planner) and [Project Planner](guide_templates_professional#project-planner-project-planner).
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**

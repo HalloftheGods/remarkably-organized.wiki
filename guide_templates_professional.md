@@ -1,6 +1,6 @@
 # User Guide: Professional & Business
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -18,7 +18,7 @@ The **Professional & Business** templates are designed for knowledge workers, fr
 
 - Sections to define the Project Scope and Objectives.
 - A team roles block to clarify who is responsible for what.
-- A timeline tracker mapping major milestones against target dates. (Cross-referenced in [Sprint Planner](guide_templates_productivity.md#task-list---sprint-planner-sprint-planner) and [Bi-Weekly Planner / Sprint Log](guide_templates_agendas.md#bi-weekly-planner--sprint-log-agenda-biweek).)
+- A timeline tracker mapping major milestones against target dates. (Cross-referenced in [Sprint Planner](guide_templates_productivity#task-list---sprint-planner-sprint-planner) and [Bi-Weekly Planner / Sprint Log](guide_templates_agendas#bi-weekly-planner--sprint-log-agenda-biweek).)
 - Space for resource allocation and budget notes.
 
 ### Meeting Minutes (`meeting-minutes`)
@@ -30,7 +30,7 @@ The **Professional & Business** templates are designed for knowledge workers, fr
 - Header details for Date, Time, Location, and Meeting Objective.
 - An attendees list to log who was present (and who was absent).
 - A large central space for taking freeform minutes.
-- A critical "Action Items" log at the bottom to assign tasks and deadlines to specific people before adjourning. (If you need basic checklists for follow-up actions, see [To-do List](guide_templates_productivity.md#to-do-list-small--medium--large-todo-small-todo-todo-large).)
+- A critical "Action Items" log at the bottom to assign tasks and deadlines to specific people before adjourning. (If you need basic checklists for follow-up actions, see [To-do List](guide_templates_productivity#to-do-list-small--medium--large-todo-small-todo-todo-large).)
 
 ---
 
@@ -94,4 +94,4 @@ The **Professional & Business** templates are designed for knowledge workers, fr
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**

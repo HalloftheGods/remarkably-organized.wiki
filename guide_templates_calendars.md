@@ -1,6 +1,6 @@
 # User Guide: Calendars & Timelines
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
@@ -61,7 +61,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 **Key Features:**
 
 - Sections for primary focus areas, required milestones, and actionable sub-tasks.
-- Helps translate high-level annual visions into achievable quarterly steps. Pair this with [Task Progress](guide_templates_productivity.md#task-list-priority-progress) to monitor completion.
+- Helps translate high-level annual visions into achievable quarterly steps. Pair this with [Task Progress](guide_templates_productivity#task-list-priority-progress) to monitor completion.
 
 ## Quarter Overview (`overview-quarter`)
 
@@ -80,7 +80,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 **Key Features:**
 
 - Standard date cells with ample writing room.
-- Fully supports **External Calendar Syncing**: If you import an ICS calendar, events will automatically populate into the correct date cells (see [Calendar Syncing Details](planner_features.md#calendar-event-syncing)).
+- Fully supports **External Calendar Syncing**: If you import an ICS calendar, events will automatically populate into the correct date cells (see [Calendar Syncing Details](planner_features#calendar-event-syncing)).
 
 ## Monthly Calendar – With Notes (`calendar-month-with-notes`)
 
@@ -90,8 +90,8 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 
 - Compacts the calendar grid slightly to make room for a lined sidebar column.
 - The sidebar is perfect for a master monthly task list or habit tracker.
-- Also supports **External Calendar Syncing** (see [Calendar Syncing Details](planner_features.md#calendar-event-syncing)).
+- Also supports **External Calendar Syncing** (see [Calendar Syncing Details](planner_features#calendar-event-syncing)).
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
