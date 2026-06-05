@@ -85,3 +85,6 @@ The main `planner/+page.svelte` (1800+ lines) should be decomposed into separate
 - `CalendarPanel.svelte`
 - `ExtrasPanel.svelte`
 - `BackupPanel.svelte`
+
+---
+⬅️ **[Back to Wiki Home](Home.md)**

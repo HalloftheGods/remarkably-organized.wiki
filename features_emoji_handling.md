@@ -21,3 +21,6 @@ The setup wizard features a custom design row dedicated to Emojis (under the Typ
 
 - **Checkbox Toggle**: Positioned at the far left of the row, labeled "Yes, Emojis" when checked and "No Emojis" when unchecked.
 - **Emoji Customization Inputs**: When emojis are enabled, a spaced-around row of input boxes allows the user to customize the emojis used for quarters (Q1-Q4) and months (using standard three-letter abbreviations: Jan, Feb, Mar, etc.).
+
+---
+⬅️ **[Back to Planner Features](planner_features.md)** | 🏠 **[Back to Wiki Home](Home.md)**

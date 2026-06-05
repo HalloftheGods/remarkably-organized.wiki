@@ -18,3 +18,6 @@ A search box is placed in the top-right corner of the template gallery modal (`G
 - **State Management**: Search state is managed via Svelte 5 reactive runes (`$state` and `$derived.by`).
 - **Dynamic Derivation**: The results are derived on the fly without state duplication from standard template categories.
 - **Component**: [GalleryModal.svelte](file:///home/xopher/www/x/remarkably-organized/src/routes/planner/GalleryModal.svelte)
+
+---
+⬅️ **[Back to Planner Features](planner_features.md)** | 🏠 **[Back to Wiki Home](Home.md)**

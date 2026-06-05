@@ -53,6 +53,13 @@ The **Agendas & Schedules** templates are where the tactical planning happens. W
 - Sections for setting a daily intention, expressing gratitude (see [Gratitude Page](guide_templates_personal.md#gratitude--affirmation-page-gratitude-page)), and checking in with how your body feels.
 - Includes a standard schedule block alongside evening reflection prompts.
 
+### Daily Notes (`notes-day`)
+**What it is:** A structured daily notes page.
+**When to use it:** When your calendar and schedules are managed elsewhere, but you need a dedicated page to log meetings, notes, and thoughts for a specific day.
+**Key Features:**
+- A clean lined page headered with the current date.
+- Includes a task check-list column alongside freeform lined note-taking space.
+
 ---
 
 ## Weekly Templates

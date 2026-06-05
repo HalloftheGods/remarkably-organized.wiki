@@ -16,3 +16,6 @@ The feature is integrated directly into the atomic `TemplateThumbnail` component
 - **Library Used**: `html-to-image` (`toPng`)
 - **Isolation**: Clones the page render container off-screen to run the capture without affecting the on-screen UI layout or size.
 - **Safety**: Automatically strips the downloader FAB from the cloned element before capturing to ensure it is not present in the exported image.
+
+---
+⬅️ **[Back to Planner Features](planner_features.md)** | 🏠 **[Back to Wiki Home](Home.md)**

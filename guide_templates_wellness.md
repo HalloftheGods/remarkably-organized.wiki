@@ -62,4 +62,22 @@ The **Wellness & Health** templates are designed to help you nurture your body a
 
 ---
 
+## Habit Tracking
+
+### Habit Checkboxes – Grouped by Week (`habit-year-by-week`)
+**What it is:** A yearly tracker structured week-by-week.
+**When to use it:** When tracking long-term habits (e.g., flossing, exercising, reading) over the course of a year, grouped by weekly increments.
+**Key Features:**
+- A comprehensive yearly layout broken down into 52 weeks.
+- Allows tracking multiple habits side-by-side with clear weekly checkpoints.
+
+### Habit Checkboxes – Grouped by Month (`habit-year-by-month`)
+**What it is:** A yearly tracker structured month-by-month.
+**When to use it:** For high-level habit tracking where you want to see your progress on monthly increments.
+**Key Features:**
+- Displays monthly progress grids.
+- Perfect for visualizing streaks or frequency patterns over the entire calendar year.
+
+---
+
 ⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
