@@ -1,6 +1,6 @@
 # User Guide: Productivity & Task Management
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home)**
 
 ---
 
