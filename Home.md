@@ -20,6 +20,7 @@ Project documentation for the Remarkably Organized Planner.
 - [[Planner Features|planner_features]] — Feature directory and usage guide
 - [[Presets Library|features_presets_library]] — Starter configurations and setup wizard integration
 - [[Planner Architecture|planner_architecture]] — Component architecture and state management
+- [[Analytics & Telemetry|features_analytics_tracking]] — Telemetry tracking events and page tracking implementation
 
 ## Quick Links
 
