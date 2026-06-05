@@ -6,7 +6,7 @@ Whether you're looking for the perfect daily agenda, a tracker for your fitness 
 
 ---
 
-## 📅 [Calendars & Timelines](guide_templates_calendars.md)
+## 📅 [Calendars & Timelines](guide_templates_calendars)
 
 Explore our high-level planning tools, including full-year grids, quarterly overviews, monthly calendars with synced events, and future logs.
 
