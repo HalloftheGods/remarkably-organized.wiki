@@ -18,4 +18,5 @@ The feature is integrated directly into the atomic `TemplateThumbnail` component
 - **Safety**: Automatically strips the downloader FAB from the cloned element before capturing to ensure it is not present in the exported image.
 
 ---
+
 ⬅️ **[Back to Planner Features](planner_features.md)** | 🏠 **[Back to Wiki Home](Home.md)**

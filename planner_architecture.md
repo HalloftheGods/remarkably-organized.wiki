@@ -87,4 +87,5 @@ The main `planner/+page.svelte` (1800+ lines) should be decomposed into separate
 - `BackupPanel.svelte`
 
 ---
+
 ⬅️ **[Back to Wiki Home](Home.md)**

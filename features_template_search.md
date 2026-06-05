@@ -20,4 +20,5 @@ A search box is placed in the top-right corner of the template gallery modal (`G
 - **Component**: [GalleryModal.svelte](file:///home/xopher/www/x/remarkably-organized/src/routes/planner/GalleryModal.svelte)
 
 ---
+
 ⬅️ **[Back to Planner Features](planner_features.md)** | 🏠 **[Back to Wiki Home](Home.md)**
