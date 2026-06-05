@@ -61,7 +61,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 **Key Features:**
 
 - Sections for primary focus areas, required milestones, and actionable sub-tasks.
-- Helps translate high-level annual visions into achievable quarterly steps. Pair this with [Task Progress](guide_templates_productivity.md#task-list-priority-progress) to monitor completion.
+- Helps translate high-level annual visions into achievable quarterly steps. Pair this with [Task Progress](guide_templates_productivity#task-list-priority-progress) to monitor completion.
 
 ## Quarter Overview (`overview-quarter`)
 
@@ -94,4 +94,4 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 
 ---
 
-⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference.md)** | 🏠 **[Back to Wiki Home](Home.md)**
+⬅️ **[Back to Master Templates Reference Guide](guide_user_templates_reference)** | 🏠 **[Back to Wiki Home](Home)**
