@@ -88,8 +88,8 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 **When to use it:** When you need the structure of a monthly calendar but also want a place to list monthly to-dos, ongoing goals, or parking-lot ideas.
 **Key Features:**
 
-- Compacts the calendar grid slightly to make room for a lined sidebar column.
-- The sidebar is perfect for a master monthly task list or habit tracker.
+- Compacts the calendar grid slightly to make room for a dotted notes section.
+- The notes are perfect for a master monthly task list or habit tracker.
 - Also supports **External Calendar Syncing** (see [Calendar Syncing Details](planner_features#calendar-event-syncing)).
 
 ---
