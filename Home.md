@@ -2,7 +2,20 @@
 
 Project documentation for the Remarkably Organized Planner.
 
-## Pages
+## User Guides & Walkthroughs
+
+- **[[Master Templates Reference Guide|guide_user_templates_reference]]** — Start here! A comprehensive directory of all 69 page templates.
+  - [[Calendars & Timelines|guide_templates_calendars]]
+  - [[Agendas & Schedules|guide_templates_agendas]]
+  - [[Productivity & Task Management|guide_templates_productivity]]
+  - [[Wellness & Health|guide_templates_wellness]]
+  - [[Personal & Spiritual|guide_templates_personal]]
+  - [[Home & Lifestyle|guide_templates_home]]
+  - [[Education & Academics|guide_templates_education]]
+  - [[Professional & Business|guide_templates_professional]]
+  - [[Notes & Sketchpads|guide_templates_notes_sketchpads]]
+
+## System & Architecture
 
 - [[Planner Features|planner_features]] — Feature directory and usage guide
 - [[Presets Library|features_presets_library]] — Starter configurations and setup wizard integration
