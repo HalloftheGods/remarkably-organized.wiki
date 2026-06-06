@@ -4,8 +4,8 @@ A reference of all available planner features and page types.
 
 ## Calendar Spreads
 
-| Spread                                                                      | Description                                      |
-| --------------------------------------------------------------------------- | ------------------------------------------------ |
+| Spread                                                                   | Description                                      |
+| ------------------------------------------------------------------------ | ------------------------------------------------ |
 | [Yearly](guide_templates_calendars#year-calendar-calendar-year)          | Full-year calendar grid with optional note pages |
 | [Quarterly](guide_templates_calendars#quarter-calendar-calendar-quarter) | 3-month overview with goals and note pages       |
 | [Monthly](guide_templates_calendars#monthly-calendar-calendar-month)     | Calendar grid with or without notes sidebar      |
@@ -14,8 +14,8 @@ A reference of all available planner features and page types.
 
 ## Page Templates
 
-| Template                                                                                                                                     | Best For                               |
-| -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| Template                                                                                                                                  | Best For                               |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
 | [Blank](guide_templates_notes_sketchpads#blank-page-blank)                                                                                | Freeform sketching, mind maps          |
 | [Dotted Grid (S/M/L)](guide_templates_notes_sketchpads#sketch---dotted-grid-small--medium--large-dotted-small-dotted-medium-dotted-large) | Bullet journaling, wireframes          |
 | [Grid (S/M/L)](guide_templates_notes_sketchpads#sketch---grid-small--medium--large-grid-small-grid-medium-grid-large)                     | Technical drawings, structured layouts |
