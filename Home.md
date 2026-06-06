@@ -21,6 +21,7 @@ Project documentation for the Remarkably Organized Planner.
 - [[Presets Library|features_presets_library]] — Starter configurations and setup wizard integration
 - [[Planner Architecture|planner_architecture]] — Component architecture and state management
 - [[Analytics & Telemetry|features_analytics_tracking]] — Telemetry tracking events and page tracking implementation
+- [[PDF Generation & Printing|features_pdf_generation_printing]] — Unified print pipeline and calendar sync check
 
 ## Quick Links
 

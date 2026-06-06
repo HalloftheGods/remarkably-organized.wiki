@@ -53,5 +53,5 @@ Import events from external ICS URLs (Google Calendar, iCloud, etc.) that popula
 
 - Save/load settings to browser localStorage
 - Export/import settings as JSON files
-- Print-to-PDF with optional high-resolution (1404×1872) output
+- [[Print-to-PDF|features_pdf_generation_printing]] with optional high-resolution (1404×1872) output, unified setup wizard flow, and automatic calendar sync check
 - Reset to factory defaults
