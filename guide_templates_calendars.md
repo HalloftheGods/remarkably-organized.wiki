@@ -81,6 +81,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 
 - Standard date cells with ample writing room.
 - Fully supports **External Calendar Syncing**: If you import an ICS calendar, events will automatically populate into the correct date cells (see [Calendar Syncing Details](planner_features#calendar-event-syncing)).
+- **Dynamic Week Columns**: The week column automatically aligns to the side of the page where the sidebar navigation is positioned. The border is styled on the inside of the week column (left side when on the right, right side when on the left) to leave the outer edge clean and borderless.
 
 ## Monthly Calendar – With Notes (`calendar-month-with-notes`)
 
@@ -91,6 +92,7 @@ The **Calendars & Timelines** templates are the backbone of your Remarkably Orga
 - Compacts the calendar grid slightly to make room for a dotted notes section.
 - The notes are perfect for a master monthly task list or habit tracker.
 - Also supports **External Calendar Syncing** (see [Calendar Syncing Details](planner_features#calendar-event-syncing)).
+- **Dynamic Week Columns**: Week columns dynamically align with the sidebar position, and borders are kept on the inside to maintain a clean outer margin.
 
 ---
 

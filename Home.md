@@ -19,6 +19,7 @@ Project documentation for the Remarkably Organized Planner.
 
 - [[Planner Features|planner_features]] — Feature directory and usage guide
 - [[Presets Library|features_presets_library]] — Starter configurations and setup wizard integration
+- [[Theme Gallery|features_theme_gallery]] — Paint-swatch style visual theme picker
 - [[Planner Architecture|planner_architecture]] — Component architecture and state management
 - [[Analytics & Telemetry|features_analytics_tracking]] — Telemetry tracking events and page tracking implementation
 - [[PDF Generation & Printing|features_pdf_generation_printing]] — Unified print pipeline and calendar sync check

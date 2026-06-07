@@ -48,10 +48,10 @@ All planner state lives in `PlannerSettings` class (`src/lib/state/planner-setti
 
 Located in `src/lib/components/`:
 
-| Component                       | Purpose                                                  |
-| ------------------------------- | -------------------------------------------------------- |
-| `Page.layout.svelte`            | Base page wrapper with sizing and navigation slots       |
-| `Grid.molecule.svelte`          | Renders dotted/grid/lined/numbered/todo page backgrounds |
+| Component                         | Purpose                                                  |
+| --------------------------------- | -------------------------------------------------------- |
+| `Page.layout.svelte`              | Base page wrapper with sizing and navigation slots       |
+| `Grid.molecule.svelte`            | Renders dotted/grid/lined/numbered/todo page backgrounds |
 | `CalendarYear.template.svelte`    | Year calendar grid                                       |
 | `CalendarQuarter.template.svelte` | Quarter calendar grid                                    |
 | `CalendarMonth.template.svelte`   | Month calendar with optional events                      |
