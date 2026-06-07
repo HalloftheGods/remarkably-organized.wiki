@@ -9,7 +9,7 @@ The presets library is exposed as a dedicated, fully indexable, and searchable p
 - **Search Capabilities**: Dynamic search filtering matches against preset names, categories, and description fields.
 - **Category Tabs**: Users can narrow down setups via category filters (Essentials, Work, Academic, Lifestyle, Wellness, Hobbies). Tabs are rendered as crawler-friendly links (`/presets/CATEGORY`) to allow search engines to index them as distinct static pages.
 - **Route Structure**: Dynamic routing is resolved via `src/routes/presets/[[category]]/+page.svelte` using optional parameter SvelteKit routing.
-- **Direct Links**: Each card renders a direct, SSR-friendly link to `/planner/<compressed-settings>?preset=<presetId>`.
+- **Direct Links**: Each card renders a direct, SSR-friendly link to `/planner?preset=<presetId>&print=1`.
 - **Markdown Copier**: A dedicated button compiles a markdown formatted checklist of all presets with emojis and links, and copies it directly to the clipboard (useful for sharing on Reddit, blogs, or templates lists).
 
 ## 2. Dynamic High-SEO Page Titles
@@ -33,7 +33,7 @@ A TypeScript script (`scripts/generate-sitemap.ts`) automatically generates `sta
 
 - It includes the static pages (`/`, `/planner`, `/presets`, `/privacy`, `/terms`).
 - It processes all presets from the `src/lib/data/presets` data module.
-- It compresses each preset's configurations using `lz-string` and creates a direct, crawlable absolute locator link: `https://planner.mycompassconsulting.com/planner/<compressed-config>?preset=<presetId>`.
+- It creates a direct, crawlable absolute locator link: `https://planner.mycompassconsulting.com/planner?preset=<presetId>&print=1`.
 
 ### Running the Generator
 
