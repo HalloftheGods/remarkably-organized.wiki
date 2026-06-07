@@ -23,14 +23,16 @@ Standard configurations are defined under the [presets/](file:///home/xopher/www
 - **Wellness**: Workout logs, meal planners, and habit tracking.
 - **Author's**: Specialized personal configuration with dark backgrounds.
 
-## State Persistence & Selection Tracking
+## State Persistence, Selection & URL Tracking
 
-When a preset is loaded in the wizard (`HelpModal.svelte`):
+When a preset is loaded (via the wizard or a preset link like `/planner/preset-id` or `/planner?preset=preset-id`):
 
 1. The configuration is deserialized into the global `settings` state using `settings.deserialize(...)`.
-2. The URL is updated to store the serialized state or cleared if using the default configuration.
-3. The selected preset's ID is saved in `localStorage` under the key `ro_selected_preset_id`.
-4. A reactive state variable `selectedPresetId` in the wizard tracks this value to apply the `.selected` style class to the active card.
+2. The selected preset's ID is saved in `localStorage` under the key `ro_selected_preset_id`.
+3. A reactive state variable `selectedPresetId` in the wizard tracks this value to apply the `.selected` style class to the active card.
+4. If the active configuration matches the preset configuration exactly, the URL pathname is clean-coded to `/planner/preset-id` and search params are removed.
+5. If the user modifies any setting so that the configuration differs from the preset configuration, the URL is immediately updated to `/planner/<compressed-edits>` using LZString to encode their customized settings.
+6. If the user reverts all changes back to match the preset exactly, the URL is restored back to `/planner/preset-id`.
 
 ## Custom Presets
 
