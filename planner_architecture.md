@@ -48,20 +48,20 @@ All planner state lives in `PlannerSettings` class (`src/lib/state/planner-setti
 
 Located in `src/lib/components/`:
 
-| Component                | Purpose                                                  |
-| ------------------------ | -------------------------------------------------------- |
-| `Page.svelte`            | Base page wrapper with sizing and navigation slots       |
-| `Grid.svelte`            | Renders dotted/grid/lined/numbered/todo page backgrounds |
-| `CalendarYear.svelte`    | Year calendar grid                                       |
-| `CalendarQuarter.svelte` | Quarter calendar grid                                    |
-| `CalendarMonth.svelte`   | Month calendar with optional events                      |
-| `AgendaDay.svelte`       | Hourly daily agenda                                      |
-| `AgendaWeek.svelte`      | Weekly agenda matrix                                     |
-| `HabitsYear.svelte`      | Habit tracking grids                                     |
-| `TaskProgress.svelte`    | Progress bar task list                                   |
-| `MeetingMinutes.svelte`  | Meeting template                                         |
-| `FinanceTracker.svelte`  | Budget tracking template                                 |
-| `Toast.svelte`           | Toast notification UI                                    |
+| Component                       | Purpose                                                  |
+| ------------------------------- | -------------------------------------------------------- |
+| `Page.layout.svelte`            | Base page wrapper with sizing and navigation slots       |
+| `Grid.molecule.svelte`          | Renders dotted/grid/lined/numbered/todo page backgrounds |
+| `CalendarYear.template.svelte`    | Year calendar grid                                       |
+| `CalendarQuarter.template.svelte` | Quarter calendar grid                                    |
+| `CalendarMonth.template.svelte`   | Month calendar with optional events                      |
+| `AgendaDay.template.svelte`       | Hourly daily agenda                                      |
+| `AgendaWeek.template.svelte`      | Weekly agenda matrix                                     |
+| `HabitsYear.template.svelte`      | Habit tracking grids                                     |
+| `TaskProgress.template.svelte`    | Progress bar task list                                   |
+| `MeetingMinutes.template.svelte`  | Meeting template                                         |
+| `FinanceTracker.template.svelte`  | Budget tracking template                                 |
+| `Toast.molecule.svelte`           | Toast notification UI                                    |
 
 ## Key Patterns
 

@@ -48,6 +48,7 @@ Import events from external ICS URLs (Google Calendar, iCloud, etc.) that popula
 - Dashboard index page
 - Topbar and sidebar navigation with font customization
 - Light and dark cover themes
+- [[Hero Image Rotation|features_hero_image_rotation]] with lazy-loading and cross-fade animations on the landing page
 
 ## Backup & Export
 
