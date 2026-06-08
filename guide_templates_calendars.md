@@ -4,7 +4,7 @@
 
 ---
 
-The **Calendars & Timelines** templates are the backbone of your Remarkably Organized Planner, offering a structured, high-level view of your days, months, quarters, and year. They are designed to keep you oriented across the entire year while leaving space for large-scale planning.
+The **Calendars & Timelines** templates are the backbone of your My Remarkably Organized Planner, offering a structured, high-level view of your days, months, quarters, and year. They are designed to keep you oriented across the entire year while leaving space for large-scale planning.
 
 ---
 

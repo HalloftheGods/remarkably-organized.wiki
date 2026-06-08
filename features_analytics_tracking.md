@@ -1,6 +1,6 @@
 # Analytics & Stats Tracking
 
-This document describes the analytics tracking system, page tracking, and telemetry event structure implemented in the Remarkably Organized planner.
+This document describes the analytics tracking system, page tracking, and telemetry event structure implemented in the My Remarkably Organized planner.
 
 ## 1. Page Tracking & Duplicate Prevention
 

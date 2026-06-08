@@ -1,6 +1,6 @@
 # Templates Reference Guide
 
-Welcome to the **Remarkably Organized Planner** Templates Reference Guide. This master directory connects you to detailed walkthroughs for every single page template available in the planner.
+Welcome to the **My Remarkably Organized Planner** Templates Reference Guide. This master directory connects you to detailed walkthroughs for every single page template available in the planner.
 
 Whether you're looking for the perfect daily agenda, a tracker for your fitness goals, or a premium character sheet for your novel, these guides explain the purpose and features of each layout.
 

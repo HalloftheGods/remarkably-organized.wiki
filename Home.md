@@ -1,6 +1,6 @@
-# Remarkably Organized — Wiki
+# My Remarkably Organized — Wiki
 
-Project documentation for the Remarkably Organized Planner.
+Project documentation for the My Remarkably Organized Planner.
 
 ## User Guides & Walkthroughs
 

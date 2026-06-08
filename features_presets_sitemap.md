@@ -16,16 +16,16 @@ The presets library is exposed as a dedicated, fully indexable, and searchable p
 
 All routes have been standardized to implement clean, high-performance SEO page titles:
 
-- **Landing Page (`/`)**: `Remarkably Organized — Custom Planner Builder for reMarkable & E-Ink Tablets`
+- **Landing Page (`/`)**: `My Remarkably Organized — Custom Planner Builder for reMarkable & E-Ink Tablets`
 - **Presets Library (`/presets/[[category]]`)**:
-  - If no category is selected: `E-Ink Planner Presets Library — Remarkably Organized`
-  - If a category is selected (e.g. `/presets/work`): `{CategoryName} Custom E-Ink Planner Presets — Remarkably Organized` (with dynamic category-specific meta descriptions for targeted crawling).
-- **Privacy Policy (`/privacy`)**: `Privacy Policy — Remarkably Organized`
-- **Terms of Service (`/terms`)**: `Terms of Service — Remarkably Organized`
+  - If no category is selected: `E-Ink Planner Presets Library — My Remarkably Organized`
+  - If a category is selected (e.g. `/presets/work`): `{CategoryName} Custom E-Ink Planner Presets — My Remarkably Organized` (with dynamic category-specific meta descriptions for targeted crawling).
+- **Privacy Policy (`/privacy`)**: `Privacy Policy — My Remarkably Organized`
+- **Terms of Service (`/terms`)**: `Terms of Service — My Remarkably Organized`
 - **Planner Route (`/planner/[[settings]]`)**:
   - Automatically reads the `preset` query parameter via the load function (+page.ts).
-  - If a preset is loaded: `{preset.name} Custom E-Ink Planner — Remarkably Organized`
-  - Otherwise: `Custom E-Ink Planner Builder — Remarkably Organized`
+  - If a preset is loaded: `{preset.name} Custom E-Ink Planner — My Remarkably Organized`
+  - Otherwise: `Custom E-Ink Planner Builder — My Remarkably Organized`
 
 ## 3. Sitemap Generator Script
 

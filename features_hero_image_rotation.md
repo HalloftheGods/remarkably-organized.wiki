@@ -1,6 +1,6 @@
 # Hero Image Rotation Feature
 
-This document details the hero image rotation feature implemented on the main splash/landing page of Remarkably Organized.
+This document details the hero image rotation feature implemented on the main splash/landing page of My Remarkably Organized.
 
 ## Overview
 

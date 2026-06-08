@@ -1,6 +1,6 @@
 # Atomic Design Architecture
 
-A component organization pattern to ensure structure, readability, and consistency across Remarkably Organized.
+A component organization pattern to ensure structure, readability, and consistency across My Remarkably Organized.
 
 ## Core Rules
 
