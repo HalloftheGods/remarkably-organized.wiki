@@ -22,6 +22,13 @@ Standard configurations are defined under the [presets/](file:///home/xopher/www
 - **Sketchpad**: Dotted-grid canvas for bullet journaling.
 - **Wellness**: Workout logs, meal planners, and habit tracking.
 - **Author's**: Specialized personal configuration with dark backgrounds.
+## Top Planners Category
+
+The library features a "Top Planners" category (previously "All Presets") that highlights the most popular templates:
+
+- **Filtering**: Instead of displaying every single configuration, this category displays only presets that have been downloaded/planned at least once (i.e. `planned` load count > 0).
+- **Sorting**: Presets in the "Top Planners" category are ordered dynamically based on their total "planned" count in descending order.
+- **Other Categories**: Presets remain organized under their respective category tabs (e.g., Essentials, Wellness), where all templates belonging to that category are visible.
 
 ## State Persistence, Selection & URL Tracking
 
