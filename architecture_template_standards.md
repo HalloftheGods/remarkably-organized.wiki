@@ -59,7 +59,30 @@ Current standardized elements include:
 - `.label`
 - `.line` and `.lines`
 
-## 5. Standardized Configuration State
+## 5. Semantic Markup & Field Atoms
+
+Instead of manually constructing nested `div`s, `label`s, and `strong` tags for simple input fields, always utilize semantic layout tags (e.g., `<header>`) and the `<Field>` atom component. The `<Field>` component automatically handles rendering emojis, applying the standardized `utilities.css` styles for headers/labels, and keeps the template markup concise and minified.
+
+```svelte
+<!-- Do this: -->
+<header>
+	<div class="field flex-2">
+		<Field i="💲">Starting Balance</Field>
+	</div>
+</header>
+
+<!-- Don't do this: -->
+<div class="grid...">
+	<div class="flex-1 flex-col-1">
+		<strong class="...">STARTING BALANCE</strong>
+		<div class="...">
+			{#if showEmoji}<span class="...">💲</span>{/if}
+		</div>
+	</div>
+</div>
+```
+
+## 6. Standardized Configuration State
 
 Use Svelte 5 `$derived` state to seamlessly handle user settings. Ensure that orientation and emoji toggles are processed uniformly across templates.
 
