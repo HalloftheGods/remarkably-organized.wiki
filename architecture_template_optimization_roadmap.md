@@ -15,6 +15,30 @@ Below is an automated ranking of templates by "Heaviness", calculated via a heur
 
 ---
 
+## ✅ Completed Optimizations
+
+The following templates have been fully migrated to scoped SCSS, `@utility` shortcuts, `<Field>` atoms, and clean Svelte markup:
+
+| Template          | Phase   | Key Changes                                               |
+| ----------------- | ------- | --------------------------------------------------------- |
+| AgendaDaySplit    | Phase 1 | SCSS block, shortcuts, `<Field>` atoms                    |
+| AgendaWeek        | Phase 1 | SCSS block, semantic classes                              |
+| AgendaDay         | Phase 1 | `<Field>`, `<RowInput>`, `<AgendaEvent>`, clean grid      |
+| AgendaWeekTimebox | Phase 1 | SCSS block, `class:` directives, removed inline Tailwind  |
+| HabitsYear        | Phase 1 | Shortcuts, view-mapping pattern                           |
+| NotesDay          | Phase 1 | Full `@utility` shortcut migration                        |
+| NotesWeek         | Phase 1 | Shortcuts, `@const` pattern                               |
+| LessonPlan        | Phase 1 | `<Field>`, `<RowInput>`, shortcuts                        |
+| CalendarMonth     | Phase 1 | SCSS block, semantic classes, removed inline Tailwind     |
+| AgendaDayMindful  | Phase 1 | SCSS block, `class:` directives, shortcut utilities       |
+| GoalsQuarter      | Phase 1 | SCSS block, `class:landscape` directive                   |
+| EnergyMatrix      | Phase 1 | SCSS block, quadrant data extraction, reduced duplication |
+| CharacterSheet    | Phase 2 | SCSS block, `<Field>` atoms                               |
+| NatalChart        | Phase 1 | SCSS block, ledger pattern                                |
+| ChoreChart        | Phase 3 | SCSS block, `<Field>`, `<Checkbox>`                       |
+
+---
+
 ## 🛑 Phase 1: Heavy Templates (Score 50+)
 
 These templates contain the most logic, derivations, loops, or complex markup. Optimizing these first will yield the greatest performance and memory improvements during PDF generation.
@@ -24,37 +48,24 @@ These templates contain the most logic, derivations, loops, or complex markup. O
   - Simplify `$derived` state and extract complex functions to helpers.
   - Remove unnecessary inline styles and use Tailwind `@apply`.
 
-| Template                                 | Score   | Lines | Script | $derived | #each | #if | Components |
-| ---------------------------------------- | ------- | ----- | ------ | -------- | ----- | --- | ---------- |
-| AgendaDaySplit.template.svelte           | **193** | 238   | 60     | 17       | 7     | 5   | 0          |
-| AgendaDay.template.svelte                | **126** | 149   | 47     | 10       | 4     | 3   | 2          |
-| HabitsYear.template.svelte               | **123** | 308   | 33     | 9        | 4     | 3   | 2          |
-| CalendarMonth.template.svelte            | **113** | 219   | 42     | 1        | 11    | 11  | 10         |
-| NotesWeek.template.svelte                | **108** | 331   | 36     | 3        | 3     | 9   | 1          |
-| AgendaWeek.template.svelte               | **100** | 170   | 44     | 5        | 5     | 2   | 3          |
-| AgendaWeekTimebox.template.svelte        | **90**  | 127   | 41     | 4        | 4     | 4   | 1          |
-| AgendaDayHighPerformance.template.svelte | **87**  | 171   | 31     | 5        | 6     | 1   | 0          |
-| CoverPage.template.svelte                | **87**  | 333   | 31     | 1        | 1     | 8   | 1          |
-| NotesDay.template.svelte                 | **86**  | 196   | 36     | 4        | 3     | 2   | 1          |
-| ClientTracker.template.svelte            | **81**  | 291   | 12     | 4        | 3     | 7   | 4          |
-| CollectionPages.template.svelte          | **80**  | 163   | 23     | 5        | 3     | 5   | 10         |
-| LessonPlan.template.svelte               | **77**  | 136   | 21     | 2        | 9     | 7   | 4          |
-| SprintPlanner.template.svelte            | **76**  | 338   | 12     | 2        | 3     | 7   | 7          |
-| SideQuestTracker.template.svelte         | **75**  | 398   | 10     | 1        | 2     | 8   | 3          |
-| AgendaDayMindful.template.svelte         | **74**  | 148   | 22     | 3        | 6     | 5   | 3          |
-| CalendarYear.template.svelte             | **71**  | 93    | 52     | 0        | 2     | 3   | 2          |
-| EnergyMatrix.template.svelte             | **66**  | 129   | 15     | 2        | 7     | 7   | 3          |
-| DashboardPage.template.svelte            | **65**  | 248   | 15     | 1        | 4     | 6   | 0          |
-| GradeTracker.template.svelte             | **64**  | 258   | 9      | 1        | 5     | 7   | 0          |
-| DevotionalPage.template.svelte           | **58**  | 186   | 12     | 1        | 4     | 7   | 0          |
-| GratitudePage.template.svelte            | **58**  | 192   | 12     | 1        | 4     | 7   | 1          |
-| AgendaBiWeek.template.svelte             | **57**  | 109   | 23     | 3        | 4     | 0   | 2          |
-| LearningTracker.template.svelte          | **57**  | 275   | 12     | 1        | 1     | 5   | 4          |
-| CharacterSheet.template.svelte           | **56**  | 206   | 6      | 1        | 4     | 8   | 0          |
-| GardenPlanner.template.svelte            | **56**  | 238   | 9      | 1        | 1     | 8   | 8          |
-| WellnessJournal.template.svelte          | **56**  | 288   | 6      | 1        | 1     | 7   | 0          |
-| NatalChart.template.svelte               | **52**  | 306   | 6      | 1        | 4     | 1   | 0          |
-| LanguageLearning.template.svelte         | **51**  | 175   | 11     | 2        | 3     | 3   | 2          |
+| Template                         | Score  | Lines | Script | $derived | #each | #if | Components |
+| -------------------------------- | ------ | ----- | ------ | -------- | ----- | --- | ---------- |
+| CollectionPages.template.svelte  | **81** | 165   | 23     | 5        | 3     | 5   | 10         |
+| CoverPage.template.svelte        | **76** | 301   | 18     | 2        | 1     | 8   | 1          |
+| ClientTracker.template.svelte    | **73** | 208   | 12     | 4        | 3     | 7   | 4          |
+| CalendarYear.template.svelte     | **71** | 93    | 52     | 0        | 2     | 3   | 2          |
+| QuarterPage.template.svelte      | **70** | 80    | 24     | 6        | 1     | 3   | 10         |
+| AgendaBiWeek.template.svelte     | **69** | 82    | 30     | 5        | 3     | 0   | 4          |
+| CalendarQuarter.template.svelte  | **67** | 93    | 43     | 1        | 2     | 3   | 3          |
+| GradeTracker.template.svelte     | **67** | 276   | 10     | 1        | 5     | 7   | 9          |
+| SprintPlanner.template.svelte    | **66** | 215   | 14     | 2        | 3     | 7   | 7          |
+| DashboardPage.template.svelte    | **65** | 247   | 15     | 1        | 4     | 6   | 0          |
+| DevotionalPage.template.svelte   | **60** | 201   | 13     | 1        | 4     | 7   | 7          |
+| GratitudePage.template.svelte    | **60** | 201   | 13     | 1        | 4     | 7   | 5          |
+| SideQuestTracker.template.svelte | **60** | 253   | 10     | 1        | 2     | 8   | 3          |
+| GardenPlanner.template.svelte    | **57** | 243   | 10     | 1        | 1     | 8   | 14         |
+| LanguageLearning.template.svelte | **53** | 184   | 13     | 2        | 3     | 3   | 6          |
+| MonthPage.template.svelte        | **50** | 85    | 18     | 3        | 1     | 3   | 10         |
 
 ## 🟡 Phase 2: Medium Templates (Score 35 - 49)
 
@@ -64,37 +75,25 @@ These templates have a moderate amount of logic. They might contain a few loops 
   - Audit for adherence to `.planner.page` and `<Field>` atom standards.
   - Clean up orientation checks if they duplicate standard logic.
 
-| Template                           | Score  | Lines | Script | $derived | #each | #if | Components |
-| ---------------------------------- | ------ | ----- | ------ | -------- | ----- | --- | ---------- |
-| CollectionIndex.template.svelte    | **49** | 76    | 22     | 3        | 1     | 1   | 0          |
-| EventPlanner.template.svelte       | **48** | 146   | 11     | 2        | 3     | 3   | 4          |
-| MealPlanner.template.svelte        | **48** | 97    | 14     | 2        | 1     | 6   | 4          |
-| CalendarQuarter.template.svelte    | **47** | 80    | 29     | 0        | 2     | 3   | 3          |
-| SessionLog.template.svelte         | **47** | 243   | 6      | 1        | 5     | 1   | 0          |
-| PropertyListing.template.svelte    | **46** | 228   | 6      | 1        | 5     | 1   | 0          |
-| AgendaDayExecutive.template.svelte | **44** | 76    | 18     | 2        | 1     | 3   | 3          |
-| OverviewQuarter.template.svelte    | **44** | 70    | 27     | 0        | 2     | 3   | 2          |
-| AgendaDayTimebox.template.svelte   | **43** | 88    | 18     | 2        | 1     | 2   | 3          |
-| AgendaWeekFocus.template.svelte    | **43** | 110   | 14     | 2        | 3     | 1   | 0          |
-| AssignmentTracker.template.svelte  | **43** | 173   | 9      | 1        | 1     | 5   | 5          |
-| FutureLogYear.template.svelte      | **43** | 55    | 31     | 0        | 2     | 1   | 1          |
-| MeetingMinutes.template.svelte     | **42** | 238   | 10     | 0        | 2     | 2   | 8          |
-| StoicReflection.template.svelte    | **42** | 171   | 6      | 1        | 6     | 1   | 0          |
-| ContentPlanner.template.svelte     | **40** | 203   | 6      | 0        | 1     | 6   | 0          |
-| GoalsQuarter.template.svelte       | **40** | 57    | 30     | 0        | 1     | 1   | 2          |
-| TarotDraw.template.svelte          | **39** | 198   | 6      | 1        | 3     | 1   | 0          |
-| YearPage.template.svelte           | **39** | 91    | 15     | 1        | 1     | 4   | 8          |
-| DayPage.template.svelte            | **38** | 90    | 16     | 1        | 1     | 3   | 10         |
-| NotesQuarter.template.svelte       | **38** | 74    | 27     | 0        | 1     | 1   | 2          |
-| NotesYear.template.svelte          | **38** | 58    | 26     | 0        | 2     | 1   | 0          |
-| WeekPage.template.svelte           | **38** | 90    | 16     | 1        | 1     | 3   | 10         |
-| AgendaWeekSplit.template.svelte    | **37** | 65    | 19     | 1        | 3     | 0   | 0          |
-| MonthPage.template.svelte          | **37** | 83    | 16     | 1        | 1     | 3   | 10         |
-| ProjectPlanner.template.svelte     | **37** | 81    | 12     | 1        | 3     | 3   | 4          |
-| QuarterPage.template.svelte        | **37** | 79    | 16     | 1        | 1     | 3   | 10         |
-| EisenhowerMatrix.template.svelte   | **36** | 182   | 10     | 0        | 4     | 0   | 5          |
-| FinanceTracker.template.svelte     | **36** | 85    | 8      | 1        | 1     | 6   | 3          |
-| TaskProgress.template.svelte       | **35** | 178   | 8      | 1        | 1     | 1   | 0          |
+| Template                                 | Score  | Lines | Script | $derived | #each | #if | Components |
+| ---------------------------------------- | ------ | ----- | ------ | -------- | ----- | --- | ---------- |
+| CollectionIndex.template.svelte          | **48** | 74    | 22     | 3        | 1     | 1   | 0          |
+| LearningTracker.template.svelte          | **48** | 189   | 12     | 1        | 1     | 5   | 4          |
+| StoicReflection.template.svelte          | **48** | 180   | 18     | 0        | 6     | 0   | 6          |
+| NotesYear.template.svelte                | **47** | 72    | 29     | 1        | 2     | 1   | 1          |
+| OverviewQuarter.template.svelte          | **44** | 70    | 27     | 0        | 2     | 3   | 2          |
+| FutureLogYear.template.svelte            | **43** | 57    | 31     | 0        | 1     | 2   | 2          |
+| AgendaDayHighPerformance.template.svelte | **39** | 118   | 16     | 1        | 3     | 0   | 8          |
+| SessionLog.template.svelte               | **39** | 211   | 8      | 0        | 5     | 0   | 8          |
+| YearPage.template.svelte                 | **39** | 91    | 15     | 1        | 1     | 4   | 8          |
+| AgendaWeekSplit.template.svelte          | **38** | 66    | 20     | 1        | 3     | 0   | 1          |
+| DayPage.template.svelte                  | **38** | 90    | 16     | 1        | 1     | 3   | 10         |
+| WeekPage.template.svelte                 | **38** | 90    | 16     | 1        | 1     | 3   | 10         |
+| WellnessJournal.template.svelte          | **38** | 107   | 6      | 1        | 1     | 7   | 0          |
+| NotesQuarter.template.svelte             | **37** | 59    | 27     | 0        | 1     | 1   | 2          |
+| PropertyListing.template.svelte          | **37** | 190   | 8      | 0        | 5     | 0   | 11         |
+| EventPlanner.template.svelte             | **36** | 144   | 11     | 1        | 3     | 0   | 9          |
+| AgendaWeekFocus.template.svelte          | **35** | 103   | 14     | 1        | 3     | 0   | 2          |
 
 ## 🟢 Phase 3: Simple Templates (Score < 35)
 
@@ -104,19 +103,29 @@ These templates are mostly structure and likely already perform well. They only 
   - Verify that no inline styles exist.
   - Ensure correct semantic markup (`<header>`, `<footer>`, etc.).
 
-| Template                         | Score  | Lines | Script | $derived | #each | #if | Components |
-| -------------------------------- | ------ | ----- | ------ | -------- | ----- | --- | ---------- |
-| WordCountTracker.template.svelte | **34** | 132   | 6      | 1        | 4     | 1   | 0          |
-| WorkoutLog.template.svelte       | **33** | 105   | 7      | 1        | 1     | 4   | 0          |
-| OkrTracker.template.svelte       | **32** | 93    | 10     | 1        | 2     | 2   | 0          |
-| MediaTracker.template.svelte     | **29** | 122   | 6      | 1        | 2     | 1   | 0          |
-| TravelPlanner.template.svelte    | **28** | 99    | 9      | 1        | 2     | 0   | 6          |
-| MeditationLog.template.svelte    | **25** | 85    | 6      | 0        | 5     | 0   | 4          |
-| PetCare.template.svelte          | **25** | 61    | 8      | 1        | 3     | 0   | 4          |
-| RecipeCard.template.svelte       | **25** | 134   | 6      | 0        | 3     | 0   | 2          |
-| PomodoroTracker.template.svelte  | **24** | 128   | 5      | 0        | 2     | 1   | 0          |
-| ReadingLog.template.svelte       | **21** | 44    | 6      | 1        | 2     | 1   | 0          |
-| ChoreChart.template.svelte       | **20** | 53    | 7      | 0        | 1     | 3   | 1          |
+| Template                           | Score  | Lines | Script | $derived | #each | #if | Components |
+| ---------------------------------- | ------ | ----- | ------ | -------- | ----- | --- | ---------- |
+| EisenhowerMatrix.template.svelte   | **34** | 115   | 9      | 1        | 4     | 0   | 13         |
+| MealPlanner.template.svelte        | **34** | 88    | 13     | 2        | 1     | 0   | 10         |
+| MeditationLog.template.svelte      | **34** | 163   | 8      | 0        | 5     | 0   | 6          |
+| AgendaDayTimebox.template.svelte   | **33** | 88    | 17     | 1        | 1     | 0   | 5          |
+| WordCountTracker.template.svelte   | **33** | 179   | 7      | 0        | 4     | 0   | 9          |
+| AgendaDayExecutive.template.svelte | **31** | 74    | 19     | 1        | 0     | 0   | 7          |
+| TaskProgress.template.svelte       | **31** | 119   | 10     | 1        | 1     | 1   | 2          |
+| TarotDraw.template.svelte          | **30** | 161   | 8      | 0        | 3     | 0   | 5          |
+| PomodoroTracker.template.svelte    | **29** | 115   | 8      | 1        | 2     | 0   | 5          |
+| ProjectPlanner.template.svelte     | **27** | 88    | 12     | 0        | 3     | 0   | 12         |
+| TravelPlanner.template.svelte      | **27** | 103   | 8      | 1        | 2     | 0   | 7          |
+| OkrTracker.template.svelte         | **25** | 86    | 12     | 0        | 2     | 0   | 4          |
+| MeetingMinutes.template.svelte     | **23** | 81    | 11     | 0        | 2     | 0   | 10         |
+| RecipeCard.template.svelte         | **23** | 88    | 8      | 0        | 3     | 0   | 6          |
+| WorkoutLog.template.svelte         | **23** | 60    | 11     | 0        | 3     | 0   | 5          |
+| MediaTracker.template.svelte       | **22** | 105   | 7      | 0        | 2     | 0   | 3          |
+| PetCare.template.svelte            | **21** | 66    | 8      | 0        | 3     | 0   | 7          |
+| ReadingLog.template.svelte         | **21** | 102   | 7      | 0        | 2     | 0   | 3          |
+| FinanceTracker.template.svelte     | **20** | 86    | 9      | 0        | 1     | 0   | 16         |
+| AssignmentTracker.template.svelte  | **19** | 76    | 9      | 0        | 1     | 0   | 14         |
+| ContentPlanner.template.svelte     | **19** | 78    | 9      | 0        | 1     | 0   | 14         |
 
 ---
 
