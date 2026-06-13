@@ -12,7 +12,7 @@ A component organization pattern to ensure structure, readability, and consisten
 
 ```
 src/lib/components/
-├── atoms/          # Wrappers around single HTML elements (e.g. Box.atom, Text.atom, Link.atom)
+├── atoms/          # Small, logicless wrappers for elements we want styled specifically (e.g. PlannerPage, PlannerHeader)
 ├── molecules/      # Groups of atoms with no raw HTML
 ├── organisms/      # Groups of molecules and atoms with no raw HTML
 ├── page-layouts/   # High-level layouts and structures (e.g. LandingLayout.layout, Page.layout)
@@ -22,14 +22,14 @@ src/lib/components/
 
 ### Atoms (Single Elements)
 
-Atoms are the only components permitted to render raw HTML tags. They wrap a single element and pass-through props, attributes, and styles.
+Atoms are the only components permitted to render raw HTML tags. They must be small, logicless components that wrap a single element and pass-through props, attributes, and specific styling structures. Complex, multi-purpose wrappers (like the deprecated `Box` component) are strictly prohibited at this layer.
 
-- [Box.atom.svelte](file:///home/xopher/www/x/remarkably-organized/src/lib/components/atoms/Box.atom.svelte): A structural wrapper (div, section, main, footer).
-- [Text.atom.svelte](file:///home/xopher/www/x/remarkably-organized/src/lib/components/atoms/Text.atom.svelte): A typography element (p, span, small, headings).
-- [Link.atom.svelte](file:///home/xopher/www/x/remarkably-organized/src/lib/components/atoms/Link.atom.svelte): A navigation anchor.
-- [Image.atom.svelte](file:///home/xopher/www/x/remarkably-organized/src/lib/components/atoms/Image.atom.svelte): A media image element.
-- [Icon.atom.svelte](file:///home/xopher/www/x/remarkably-organized/src/lib/components/atoms/Icon.atom.svelte): An SVG or Iconify wrapper.
-- [Divider.atom.svelte](file:///home/xopher/www/x/remarkably-organized/src/lib/components/atoms/Divider.atom.svelte): A vertical/horizontal spacing boundary.
+- `PlannerPage.svelte`: Structural wrapper for `.planner.page`.
+- `PlannerHeader.svelte`: Flex header wrapper for template titles and controls.
+- `Link.atom.svelte`: A navigation anchor.
+- `Image.atom.svelte`: A media image element.
+- `Icon.atom.svelte`: An SVG or Iconify wrapper.
+- `Divider.atom.svelte`: A vertical/horizontal spacing boundary.
 
 ### Molecules (Groups of Atoms)
 
@@ -43,6 +43,8 @@ Molecules combine multiple atoms to form a simple reusable UI block. They contai
 - `Badge.molecule.svelte`: Integrates an icon and text.
 - `StatItem.molecule.svelte`: Displays a numeric stat and label.
 - `VersionBanner.molecule.svelte`: Combines decorative waves and text.
+- `MatrixQuadrant.molecule.svelte`: Standardized quadrant layout for matrices.
+- `WeeklyDayCard.molecule.svelte`: Structured day cell for notes week templates.
 
 ### Organisms (Groups of Molecules & Atoms)
 
@@ -51,12 +53,15 @@ Organisms represent distinct sections or features. They contain no raw HTML tags
 - `HeroSection.organism.svelte`: Combines title heading, subtitle paragraph, begin button, and stats.
 - `PreviewSection.organism.svelte`: Combines product preview image, badges, and layout blocks.
 - `Footer.organism.svelte`: Combines legal text, links, and copyright notices.
+- `LedgerGrid.organism.svelte`: Standardizes column and ledger layouts.
 
 ### Templates (Layout structures)
 
-Templates define how organisms and molecules are laid out on a page. They do not contain content specific to a route or state.
+Templates define how organisms and molecules are laid out on a page. They do not contain content specific to a route or state, and strictly NO raw HTML.
 
-- `LandingLayout.template.svelte`: Grid structures for the landing page layout.
+- `ClientTracker.template.svelte`
+- `EisenhowerMatrix.template.svelte`
+- `NotesWeek.template.svelte`
 
 ### Views (Routes)
 

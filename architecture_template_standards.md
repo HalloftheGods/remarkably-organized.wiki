@@ -1,54 +1,54 @@
 # Architecture: Template UI Standards
 
-This document establishes the official coding standards for creating and maintaining Page Templates in the Remarkably Organized platform. Consistent adherence to these patterns ensures our UI remains modular, maintainable, and aligned with our atomic design system.
+This document establishes the official coding standards for creating and maintaining Page Templates in the Remarkably Organized platform. Consistent adherence to these patterns ensures our UI remains modular, maintainable, and strictly aligned with our atomic design system.
 
-## 1. Root Wrapper Structure
+## 1. Root Wrapper Structure (NO Raw HTML)
 
-Every template must encapsulate its content within a primary container using the standard `planner page [template-id]` class structure.
+Templates are strictly layout composers. **No raw HTML elements (`div`, `header`, `span`, etc.) are permitted at the template level.**
 
-```html
-<div class="planner page my-template-id">
-	<!-- Template content goes here -->
-</div>
+Every template must encapsulate its content using the `PlannerPage` atom, and use corresponding atoms/molecules for internal layout.
+
+```svelte
+<script lang="ts">
+	import PlannerPage from '$atoms/PlannerPage.svelte';
+	import PlannerHeader from '$atoms/PlannerHeader.svelte';
+	import { Field } from '$atoms';
+</script>
+
+<PlannerPage class="my-template-id">
+	<PlannerHeader>
+		<Field i="📅">My Template Title</Field>
+	</PlannerHeader>
+	
+	<!-- Template content constructed via Molecules and Organisms -->
+</PlannerPage>
 ```
 
-## 2. Scoped SCSS Styling
+## 2. Scoped SCSS Styling & Global Utilities
 
-To prevent CSS leakage and maintain clean HTML markup, all template-specific styling must be placed in a `<style lang="scss">` block at the bottom of the file.
+To prevent CSS leakage and maintain clean components, do not use complex, concatenated inline styles (`style="..."`) or excessive Tailwind chains within templates.
 
-- **Nesting:** All rules MUST be nested under the specific `.[template-id]` class.
-- **No Inline Styles:** Avoid inline `style="..."` unless absolutely necessary for dynamic layout calculations.
+- **Global Layout:** Use our global utilities in `utilities.css` for standardized elements like `.row-item`, `.line`, or `.ledger-row`.
+- **Component Styling:** Specific layout grids or visual configurations should be abstracted down to their respective Molecules or Organisms.
+- **Dynamic CSS Vars:** If a template must pass dynamic variables (like scaling or offsets), pass them to the `PlannerPage` atom or use a clean `@const` mapping. 
 
-```html
-<style lang="scss">
-	.my-template-id {
-		.header-section {
-			@apply flex gap-4;
-		}
-	}
-</style>
-```
+## 3. Tailwind via `@apply` in Lower Levels
 
-## 3. Tailwind via `@apply`
-
-We exclusively use Tailwind CSS utilities, but to keep our template HTML clean and readable (Atomic Design), apply these utilities inside the nested SCSS using `@apply`.
+We exclusively use Tailwind CSS utilities. To keep markup clean, apply these utilities inside the nested SCSS using `@apply` within the **Atoms, Molecules, and Organisms**, keeping the Template layer purely structural.
 
 ```scss
-// Do this:
+// In a Molecule or Atom component
 .stat-box {
 	@apply bg-[var(--bg-subtle)] 
 	flex flex-col p-4 
 	rounded-md 
 	border border-[var(--outline)];
 }
-
-// Don't do this in HTML:
-// <div class="flex flex-col p-4 bg-[var(--bg-subtle)] rounded-md border border-[var(--outline)]">
 ```
 
 ## 4. Global Utilities (`utilities.css`)
 
-Structural UI elements that are reused across multiple templates must be abstracted into `src/lib/styles/utilities.css` under `@layer components` and `.planner.page` wrapper.
+Structural UI elements that are reused across multiple components are abstracted into `src/lib/styles/utilities.css` under `@layer components` and the `.planner.page` wrapper.
 
 Current standardized elements include:
 
@@ -59,27 +59,27 @@ Current standardized elements include:
 - `.label`
 - `.line` and `.lines`
 
-## 5. Semantic Markup & Field Atoms
+## 5. Semantic Markup & Atoms
 
-Instead of manually constructing nested `div`s, `label`s, and `strong` tags for simple input fields, always utilize semantic layout tags (e.g., `<header>`) and the `<Field>` atom component. The `<Field>` component automatically handles rendering emojis, applying the standardized `utilities.css` styles for headers/labels, and keeps the template markup concise and minified.
+Always utilize semantic logic-less layout atoms (e.g., `<PlannerHeader>`, `<PlannerPage>`) and specialized atoms like the `<Field>` component. The `<Field>` component automatically handles rendering emojis, applying the standardized `utilities.css` styles for headers/labels, and keeps the markup concise.
 
 ```svelte
 <!-- Do this: -->
-<header>
+<PlannerHeader>
 	<div class="field flex-2">
 		<Field i="💲">Starting Balance</Field>
 	</div>
-</header>
+</PlannerHeader>
 
-<!-- Don't do this: -->
-<div class="grid...">
+<!-- Don't do this (Raw HTML is banned in templates): -->
+<header class="flex...">
 	<div class="flex-1 flex-col-1">
 		<strong class="...">STARTING BALANCE</strong>
 		<div class="...">
 			{#if showEmoji}<span class="...">💲</span>{/if}
 		</div>
 	</div>
-</div>
+</header>
 ```
 
 ## 6. Standardized Configuration State
