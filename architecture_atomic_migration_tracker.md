@@ -3,7 +3,9 @@
 This document tracks the progress of migrating our page templates to the strict Atomic Design pattern established in `architecture_template_standards.md`.
 
 ## The Standard
+
 Templates must serve exclusively as layout composers.
+
 - **NO RAW HTML** (`div`, `header`, `span`, etc.) in `.template.svelte` files.
 - Use `PlannerPage` and `PlannerHeader` for root layout boundaries.
 - Extract complex inner logic (grids, repetitive quadrants, ledger columns) into reusable `Organisms` and `Molecules`.

@@ -1,6 +1,6 @@
 # Architecture: Template UI Standards
 
-This document establishes the official coding standards for creating and maintaining Page Templates in the Remarkably Organized platform. Consistent adherence to these patterns ensures our UI remains modular, maintainable, and strictly aligned with our atomic design system.
+This document establishes the official coding standards for creating and maintaining Page Templates in the My Remarkably Organized Planner Wizard platform. Consistent adherence to these patterns ensures our UI remains modular, maintainable, and strictly aligned with our atomic design system.
 
 ## 1. Root Wrapper Structure (NO Raw HTML)
 
@@ -19,7 +19,7 @@ Every template must encapsulate its content using the `PlannerPage` atom, and us
 	<PlannerHeader>
 		<Field i="📅">My Template Title</Field>
 	</PlannerHeader>
-	
+
 	<!-- Template content constructed via Molecules and Organisms -->
 </PlannerPage>
 ```
@@ -30,7 +30,7 @@ To prevent CSS leakage and maintain clean components, do not use complex, concat
 
 - **Global Layout:** Use our global utilities in `utilities.css` for standardized elements like `.row-item`, `.line`, or `.ledger-row`.
 - **Component Styling:** Specific layout grids or visual configurations should be abstracted down to their respective Molecules or Organisms.
-- **Dynamic CSS Vars:** If a template must pass dynamic variables (like scaling or offsets), pass them to the `PlannerPage` atom or use a clean `@const` mapping. 
+- **Dynamic CSS Vars:** If a template must pass dynamic variables (like scaling or offsets), pass them to the `PlannerPage` atom or use a clean `@const` mapping.
 
 ## 3. Tailwind via `@apply` in Lower Levels
 

@@ -1,6 +1,6 @@
-# My Remarkably Organized — Wiki
+# My Remarkably Organized Planner Wizard — Wiki
 
-Project documentation for the My Remarkably Organized Planner.
+Project documentation for the My Remarkably Organized Planner Wizard.
 
 ## User Guides & Walkthroughs
 
@@ -23,6 +23,10 @@ Project documentation for the My Remarkably Organized Planner.
 - [[Planner Architecture|planner_architecture]] — Component architecture and state management
 - [[Analytics & Telemetry|features_analytics_tracking]] — Telemetry tracking events and page tracking implementation
 - [[PDF Generation & Printing|features_pdf_generation_printing]] — Unified print pipeline and calendar sync check
+
+## Business Strategy
+
+- [[Business & Market Value|strategy_business_market_value]] — Comprehensive market analysis, value proposition, and monetization strategy
 
 ## Quick Links
 

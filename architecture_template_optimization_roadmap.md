@@ -1,6 +1,6 @@
 # Architecture: Template Optimization Roadmap
 
-This document outlines the optimization strategy for streamlining page templates in the Remarkably Organized platform, minimizing rendering footprint for PDF exports (especially for e-ink devices like the reMarkable 2).
+This document outlines the optimization strategy for streamlining page templates in the My Remarkably Organized Planner Wizard platform, minimizing rendering footprint for PDF exports (especially for e-ink devices like the reMarkable 2).
 
 ## Goal
 

@@ -1,6 +1,6 @@
 # Planner Architecture
 
-Technical architecture of the My Remarkably Organized Planner app.
+Technical architecture of the My Remarkably Organized Planner Wizard.
 
 ## Tech Stack
 
