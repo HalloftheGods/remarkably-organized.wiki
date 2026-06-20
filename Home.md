@@ -23,6 +23,7 @@ Project documentation for the My Remarkably Organized Planner Wizard.
 - [[Planner Architecture|planner_architecture]] — Component architecture and state management
 - [[Analytics & Telemetry|features_analytics_tracking]] — Telemetry tracking events and page tracking implementation
 - [[PDF Generation & Printing|features_pdf_generation_printing]] — Unified print pipeline and calendar sync check
+- [[Build Analyzer Tool|tooling_scripts_build_analyzer]] — Script for prioritizing and fixing build errors and warnings
 
 ## Business Strategy
 

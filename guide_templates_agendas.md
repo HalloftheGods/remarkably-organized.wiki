@@ -104,7 +104,7 @@ The **Agendas & Schedules** templates are where the tactical planning happens. W
 **What it is:** A horizontal layout dedicating a full row to each day.
 **When to use it:** Ideal for linear journaling, logging daily memories, or writing out detailed daily summaries.
 
-### Weekly Left Calendar / Right Notes (`agenda-week-split`)
+### Weekly Calendar & Notes (`agenda-week-split`)
 
 **What it is:** A split-page spread (often viewed side-by-side).
 **When to use it:** When you need a quick glance at the week's schedule but heavily rely on taking meeting notes or brainstorming.
